@@ -146,16 +146,3 @@ Soybean Diseases: Healthy
 Raspberry Diseases: Healthy
 
 Squash Diseases: Powdery Mildew, Healthy
-
-## Contributing
-Contributions to the project are welcome! To contribute:
-
-Fork the repository.
-
-Create a new branch for your feature or bug fix.
-
-Make your changes and commit them.
-
-Push your changes to your fork.
-
-Submit a pull request.
